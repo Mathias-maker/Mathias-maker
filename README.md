@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hi, I’m Mathias
 
-<!--
-**Mathias-maker/Mathias-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔒 Cybersecurity enthusiast | 🕵️ Bug Bounty Hunter | 💻 Developer
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- Passionate about **cybersecurity, ethical hacking, and automation**  
+- Actively participating in **bug bounty programs** (Intigriti, HackerOne, Bugcrowd)  
+- Building tools, scripts, and sharing knowledge with the community  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech & Tools
+- Languages: **Python, Bash, JavaScript**
+- Security: **Burp Suite, Nmap, FFUF, Interactsh**
+- DevOps: **Docker, GitHub Actions**
+- Others: **Linux, PowerShell, APIs**
+
+## 📂 Featured Projects
+- 🔗 [My Security Scripts](https://github.com/Mathias-maker/...) – custom tools for reconnaissance & testing  
+- 🔗 [Learning Labs](https://github.com/Mathias-maker/...) – notes and code from practical labs  
+
+## 🌐 Connect with Me
+- GitHub: [github.com/Mathias-maker](https://github.com/Mathias-maker)  
+- LinkedIn: *your-link-here*  
+- Twitter/X: *optional*  
+
+---
+⭐️ From [Mathias-maker](https://github.com/Mathias-maker)
+
+
+
